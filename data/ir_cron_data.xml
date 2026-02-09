@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <record id="cron_student_birthday_email" model="ir.cron">
+        <field name="name">Student Birthday Email</field>
+        <field name="model_id" ref="student_management.model_student_student"/>
+        <field name="state">code</field>     
+        <field name="code">model.send_birthday_email()</field>
+        <field name="user_id" ref="base.user_root"/>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+        <field name="priority">10</field>
+        <field name="active">True</field>
+    </record>
+
+</odoo>

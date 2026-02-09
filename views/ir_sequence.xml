@@ -1,0 +1,8 @@
+<odoo>
+    <record id="seq_student_student" model="ir.sequence">
+        <field name="name">Student Sequence</field>
+        <field name="code">student.student</field>
+        <field name="prefix">STD</field>
+        <field name="padding">4</field>
+    </record>
+</odoo>
